@@ -15,6 +15,7 @@
 <img width="320" height="200" alt="image" src="https://github.com/user-attachments/assets/41ea55c0-9d93-4063-ad00-025ec8164f38" />
 
 Point Blank cheat feature guide for Windows PC. The standard build includes Aimbot, Player ESP, 2D Radar, and Triggerbot. The separate Arena build provides Aimbot with adjustable FOV.
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
 
 ## Contents
 
@@ -110,10 +111,6 @@ Yes. The standard build has separate X and Y smoothing controls alongside dynami
 
 The Arena build lists Aimbot only. Player ESP, 2D Radar, and Triggerbot are part of the standard build.
 
-### What languages does the menu support?
 
-Menu languages are unspecified in the feature listing.
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
 
-## Feature reference
-
-[Point Blank functions and system requirements](https://getcheats.io/cheat/cff-point-blank?tab=functions)
